@@ -7,7 +7,7 @@ load_dotenv()
 
 # --- Configuration ---
 try:
-    genai.configure(api_key=os.environ.get("GOOGLE_API_KEY"))
+    genai.configure(api_key = "AIzaSyDdFU9MHjKf6Ga-cXzvE-niOnGACx8BQI4")
     model = genai.GenerativeModel('gemini-2.5-flash')
 except Exception as e:
     print(f"Error configuring Generative AI: {e}")
