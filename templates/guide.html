@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% import "_ui.html" as ui with context %}{% from "_icons.html" import icon %}
+{% block title %}{{ tr(g.title) }}{% endblock %}{% block description %}{{ tr(g.short) }}{% endblock %}
+{% block content %}<section class="pagehead"><div class="wrap"><p class="crumbs"><a href="/guides">{{ L('Guides', 'गाइड', 'گائیڈ') }}</a> › {{ tr(AREAS[g.area]) }}</p><h1>{{ icon(g.icon, 30) }} {{ tr(g.title) }}</h1><p class="lead">{{ tr(g.short) }}</p></div></section>
+{% set read %}{{ tr(g.title) }}. {{ tr(g.short) }} {% for s in g.steps %}{{ tr(s) }} {% endfor %}{% endset %}{% set msg %}{{ tr(g.title) }}
+{% for s in g.steps %}{{ loop.index }}. {{ tr(s) }}
+{% endfor %}{{ APP_URL }}/guides/{{ g.key }}{% endset %}
+<div class="wrap section guidegrid"><div class="stack">
+{% for n in news %}<div class="notice">{{ icon('bell', 18) }} <span><b dir="auto">{{ n.title }}</b><br><span dir="auto">{{ n.text }}</span></span></div>{% endfor %}
+<div class="card"><h2>{{ L('What to do', 'क्या करें', 'کیا کریں') }}</h2><ol class="steps">{% for s in g.steps %}<li>{{ tr(s) }}</li>{% endfor %}</ol><div class="row">{{ ui.speak(read) }}{{ ui.mark(tr(g.title)) }}{{ ui.share(msg) }}</div></div>
+{% if g.care %}<div class="card crisis-box">{{ icon('heart', 20) }} {{ tr(g.care) }}</div>{% endif %}
+<div class="card"><h2>{{ L('Papers to keep ready', 'तैयार रखने के काग़ज़', 'تیار رکھنے کے کاغذ') }}</h2><ul class="doclist">{% for p in g.papers %}<li><label><input type="checkbox"> <span>{{ tr(p) }}</span></label></li>{% endfor %}</ul></div>
+<div class="card"><h2>{{ L('The law behind it', 'इसके पीछे का क़ानून', 'اس کے پیچھے کا قانون') }}</h2>{% for s in secs %}{{ ui.secref(s) }}{% endfor %}{% for n, u in g.other %}<a class="lawchip" href="{{ u }}" target="_blank" rel="noopener"><b>{{ icon('external', 14) }}</b> <span lang="en">{{ n }}</span></a>{% endfor %}</div>
+{% if cases %}<div class="card"><h2>{{ L('Supreme Court cases', 'सर्वोच्च न्यायालय के फ़ैसले', 'سپریم کورٹ کے فیصلے') }}</h2>{% for c in cases %}<p><a href="/landmarks/{{ c.slug }}"><b lang="en">{{ c.name }}</b></a><br><span class="muted">{{ tr(c.text) }}</span></p>{% endfor %}</div>{% endif %}
+</div><aside class="stack">
+<div class="card timebox"><h3>{{ icon('timer', 20) }} {{ L('Time limit', 'समय सीमा', 'وقت کی حد') }}</h3><p>{{ tr(g.deadline) }}</p>{% if g.calc %}<a class="btn btn-small btn-ghost" href="/calculators#{{ g.calc }}">{{ L('Work out my date', 'मेरी तारीख़ निकालें', 'میری تاریخ نکالیں') }}</a>{% endif %}</div>
+<div class="card"><h3>{{ icon('pin', 20) }} {{ L('Where to go', 'कहाँ जाएँ', 'کہاں جائیں') }}</h3><p>{{ tr(g.office) }}</p></div>
+{% if g.docs %}<div class="card"><h3>{{ icon('doc', 20) }} {{ L('Ready documents', 'तैयार दस्तावेज़', 'تیار دستاویز') }}</h3>{% for d in g.docs %}<a class="btn btn-small btn-block" href="/documents/{{ d }}">{{ tr(DOCS[d].title) }}</a>{% endfor %}</div>{% endif %}
+<div class="card"><h3>{{ icon('hand', 20) }} {{ L('Need a lawyer?', 'वकील चाहिए?', 'وکیل چاہیے؟') }}</h3><p>{{ L('It may be free for you.', 'आपके लिए मुफ़्त हो सकता है।', 'آپ کے لیے مفت ہو سکتا ہے۔') }}</p><div class="row">{{ ui.tel('15100') }}<a href="/free-lawyer">{{ L('Check', 'देखें', 'دیکھیں') }}</a></div></div>
+<button class="btn btn-ghost" type="button" data-newcase='{{ {"title": tr(g.title), "kind": {"rti": "rti", "consumer": "consumer", "builder": "consumer", "medical": "consumer", "fir": "police", "cyber": "bank", "recovery": "bank", "wages": "work", "fired": "work"}.get(g.key, "other"), "papers": g.papers|map("first")|list if lang == "en" else g.papers|map(attribute=1 if lang == "hi" else 2)|list}|tojson }}'>{{ icon('plus', 18) }} {{ L('Add to my case file', 'मेरी केस फ़ाइल में जोड़ें', 'میری کیس فائل میں جوڑیں') }}</button>
+<p class="small muted">{{ L('Last checked', 'आख़िरी जाँच', 'آخری جانچ') }}: {{ CHECKED }}. {{ L('State rules can differ.', 'राज्य के नियम अलग हो सकते हैं।', 'ریاست کے اصول الگ ہو سکتے ہیں۔') }}</p></aside></div>{% endblock %}

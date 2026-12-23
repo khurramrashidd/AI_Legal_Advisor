@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% import "_ui.html" as ui with context %}{% from "_icons.html" import icon %}
+{% block title %}{{ L('Know your rights', 'अपने अधिकार जानें', 'اپنے حقوق جانیں') }}{% endblock %}
+{% block content %}{{ ui.head(L('Know your rights', 'अपने अधिकार जानें', 'اپنے حقوق جانیں'), L('Short cards you can listen to, share and keep offline.', 'छोटे कार्ड जिन्हें सुन, भेज और ऑफ़लाइन रख सकते हैं।', 'چھوٹے کارڈ جنہیں سن، بھیج اور آف لائن رکھ سکتے ہیں۔'), 'shield') }}<div class="wrap section rightsgrid">{% for k, (ic, title, guide, items) in R.RIGHTS.items() %}{% set msg %}{{ tr(title) }}
+{% for i in items %}• {{ tr(i) }}
+{% endfor %}{{ APP_URL }}/rights#{{ k }}{% endset %}<section class="card" id="{{ k }}"><h2>{{ icon(ic, 24) }} {{ tr(title) }}</h2><ul class="ticks">{% for i in items %}<li>{{ icon('check', 18) }} <span>{{ tr(i) }}</span></li>{% endfor %}</ul><div class="row">{{ ui.speak(msg) }}{{ ui.share(msg) }}<a class="chipbtn" href="/guides/{{ guide }}">{{ L('What to do', 'क्या करें', 'کیا کریں') }}</a></div></section>{% endfor %}</div>{% endblock %}

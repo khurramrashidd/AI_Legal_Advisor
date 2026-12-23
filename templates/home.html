@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% import "_ui.html" as ui with context %}{% from "_icons.html" import icon %}
+{% block title %}{{ L('Indian law in plain words', 'क़ानून आसान शब्दों में', 'قانون آسان الفاظ میں') }}{% endblock %}
+{% block content %}
+<section class="hero"><div class="wrap hero-in"><div><p class="eyebrow">{{ L('Free for everyone', 'सबके लिए मुफ़्त', 'سب کے لیے مفت') }}</p><h1>{{ L('Know what the law says. Know what to do next.', 'जानिए क़ानून क्या कहता है और अब क्या करना है।', 'جانیں قانون کیا کہتا ہے اور اب کیا کرنا ہے۔') }}</h1>
+<p class="lead">{{ L('Tell us your problem in your own words. You get clear steps, the time limit, the right office and the section of law.', 'अपनी समस्या अपने शब्दों में लिखिए। साफ़ क़दम, समय सीमा, सही दफ़्तर और क़ानून की धारा मिलेगी।', 'اپنا مسئلہ اپنے الفاظ میں لکھیں۔ صاف قدم، وقت کی حد، صحیح دفتر اور قانون کی دفعہ ملے گی۔') }}</p>
+<form class="searchbox" action="/ask" role="search"><input id="homeq" name="q" maxlength="300" required aria-label="{{ L('Your question', 'आपका सवाल', 'آپ کا سوال') }}" placeholder="{{ L('My landlord is not returning my deposit', 'मकान मालिक जमा राशि नहीं लौटा रहा', 'مالک مکان ڈپازٹ نہیں لوٹا رہا') }}">{{ ui.mic('homeq') }}<button class="btn btn-amber">{{ L('Ask', 'पूछें', 'پوچھیں') }}</button></form>
+<div class="hero-ctas"><a class="btn btn-white" href="/start">{{ icon('compare', 18) }} {{ L('What is my problem?', 'मेरी समस्या क्या है?', 'میرا مسئلہ کیا ہے؟') }}</a><a class="btn btn-outline-light" href="/free-lawyer">{{ icon('hand', 18) }} {{ L('Free lawyer', 'मुफ़्त वकील', 'مفت وکیل') }}</a></div></div>
+<div class="herocard"><h2>{{ L('Need help right now?', 'अभी मदद चाहिए?', 'ابھی مدد چاہیے؟') }}</h2>{% for key, ic, title, tels, steps in R.EMERGENCY %}<a href="/emergency#{{ key }}">{{ icon(ic, 20) }} <span>{{ tr(title) }}</span> <b dir="ltr">{{ tels[0] }}</b></a>{% endfor %}</div></div></section>
+<div class="wrap section">
+<h2>{{ L('Pick your problem', 'अपनी समस्या चुनिए', 'اپنا مسئلہ چنیں') }}</h2>
+<div class="areas">{% for a, gs in areas.items() %}<section class="card"><h3>{{ tr(AREAS[a]) }}</h3><ul class="linklist">{% for x in gs %}<li><a href="/guides/{{ x.key }}">{{ icon(x.icon, 18) }} <span>{{ tr(x.title) }}</span></a></li>{% endfor %}</ul></section>{% endfor %}</div></div>
+<div class="wrap section" id="tools"><h2>{{ L('Tools', 'टूल', 'ٹولز') }}</h2><div class="quick tiles">
+{% for href, ic, t, s in [
+('/documents', 'doc', L('Make a document', 'दस्तावेज़ बनाएँ', 'دستاویز بنائیں'), L('RTI, notice, complaint, rent agreement in Word and PDF', 'RTI, नोटिस, शिकायत, किराया क़रार, Word और PDF में', 'RTI، نوٹس، شکایت، کرایہ معاہدہ، Word اور PDF میں')),
+('/check-notice', 'alert', L('Is this notice real?', 'क्या नोटिस असली है?', 'کیا نوٹس اصلی ہے؟'), L('Fake court papers and digital arrest calls', 'नक़ली अदालती काग़ज़ और डिजिटल अरेस्ट कॉल', 'نقلی عدالتی کاغذ اور ڈیجیٹل اریسٹ کال')),
+('/read', 'search', L('Understand a paper', 'काग़ज़ समझें', 'کاغذ سمجھیں'), L('Dates, money and risky lines in a notice or agreement', 'नोटिस या क़रार में तारीख़, पैसा और जोखिम', 'نوٹس یا معاہدے میں تاریخ، پیسہ اور خطرہ')),
+('/compare', 'compare', L('Compare two agreements', 'दो क़रार मिलाएँ', 'دو معاہدے ملائیں'), L('See every change between the old and new version', 'पुराने और नए में हर बदलाव देखिए', 'پرانے اور نئے میں ہر تبدیلی دیکھیں')),
+('/calculators', 'rupee', L('Calculators', 'कैलकुलेटर', 'کیلکولیٹر'), L('Time limits, court fee, gratuity, RTI and cheque dates', 'समय सीमा, फ़ीस, ग्रेच्युटी, RTI और चेक की तारीख़ें', 'وقت کی حد، فیس، گریجویٹی، RTI اور چیک کی تاریخیں')),
+('/case-file', 'calendar', L('My case file', 'मेरी केस फ़ाइल', 'میری کیس فائل'), L('Dates, papers, reminders and the next step', 'तारीख़ें, काग़ज़, याद और अगला क़दम', 'تاریخیں، کاغذ، یاد دہانی اور اگلا قدم')),
+('/rights', 'shield', L('Know your rights', 'अपने अधिकार जानें', 'اپنے حقوق جانیں'), L('Arrest, women, tenants, workers, students', 'गिरफ़्तारी, महिलाएँ, किरायेदार, कामगार, छात्र', 'گرفتاری، خواتین، کرایہ دار، مزدور، طلبہ')),
+('/law', 'scale', L('Read the law', 'क़ानून पढ़ें', 'قانون پڑھیں'), L('%s sections of 6 laws, with notes' % n_sections|num, '6 क़ानूनों की %s धाराएँ, टिप्पणी के साथ' % n_sections|num, '6 قوانین کی %s دفعات، وضاحت کے ساتھ' % n_sections|num)),
+('/old-new', 'recycle', L('IPC to BNS', 'IPC से BNS', 'IPC سے BNS'), L('Find the new number of an old section', 'पुरानी धारा का नया नंबर', 'پرانی دفعہ کا نیا نمبر')),
+('/judgments', 'gavel', L('Judgments', 'फ़ैसले', 'فیصلے'), L('Supreme Court since 1950 and 25 High Courts', '1950 से सर्वोच्च न्यायालय और 25 उच्च न्यायालय', '1950 سے سپریم کورٹ اور 25 ہائی کورٹ')),
+('/landmarks', 'award', L('Landmark cases', 'ऐतिहासिक फ़ैसले', 'تاریخی فیصلے'), L('43 famous cases in two sentences each', '43 मशहूर फ़ैसले, दो-दो वाक्यों में', '43 مشہور فیصلے، دو دو جملوں میں')),
+('/words', 'abc', L('Court words', 'अदालती शब्द', 'عدالتی الفاظ'), L('Bail, summons, vakalatnama and more', 'ज़मानत, समन, वकालतनामा और बाक़ी', 'ضمانت، سمن، وکالت نامہ اور باقی')),
+('/study', 'education', L('Law students', 'क़ानून के छात्र', 'قانون کے طلبہ'), L('Bare Act quiz, old-to-new drill, case briefs', 'क़ानून क्विज़, पुराना-नया अभ्यास, केस ब्रीफ़', 'قانون کوئز، پرانا نیا مشق، کیس بریف')),
+('/free-lawyer', 'hand', L('Free lawyer', 'मुफ़्त वकील', 'مفت وکیل'), L('Check if you qualify and what to carry', 'देखिए आप पात्र हैं या नहीं और क्या ले जाएँ', 'دیکھیں آپ اہل ہیں یا نہیں اور کیا لے جائیں')),
+] %}<a class="quick-tile" href="{{ href }}">{{ icon(ic, 26) }}<b>{{ t }}</b><small>{{ s }}</small></a>{% endfor %}</div></div>
+{% if news %}<div class="wrap section"><h2>{{ L('Law changes', 'क़ानून में बदलाव', 'قانون میں تبدیلی') }}</h2><div class="stack">{% for n in news %}<div class="card"><b dir="auto">{{ n.title }}</b> <small class="muted">{{ n.date|day }}</small></div>{% endfor %}<p><a href="/changes">{{ L('See all', 'सब देखें', 'سب دیکھیں') }}</a></p></div></div>{% endif %}
+{% endblock %}

@@ -1,0 +1,31 @@
+{% from "_icons.html" import icon %}
+{% macro head(title, sub='', ic='') -%}
+<section class="pagehead"><div class="wrap"><h1>{% if ic %}{{ icon(ic, 30) }} {% endif %}{{ title }}</h1>{% if sub %}<p class="lead">{{ sub }}</p>{% endif %}</div></section>
+{%- endmacro %}
+{% macro inp(name, label, type='text', ph='', value='', extra='', hint='') -%}
+<label class="field"><span>{{ label }}</span><input type="{{ type }}" name="{{ name }}" placeholder="{{ ph }}" value="{{ value }}" {{ extra|safe }}>{% if hint %}<small class="muted">{{ hint }}</small>{% endif %}</label>
+{%- endmacro %}
+{% macro area(name, label, rows=4, ph='', max=4000, value='', extra='') -%}
+<label class="field"><span>{{ label }}</span><textarea name="{{ name }}" rows="{{ rows }}" maxlength="{{ max }}" placeholder="{{ ph }}" {{ extra|safe }}>{{ value }}</textarea></label>
+{%- endmacro %}
+{% macro sel(name, label, options, value='', extra='') -%}
+<label class="field"><span>{{ label }}</span><select name="{{ name }}" {{ extra|safe }}>{% for v, t in options %}<option value="{{ v }}"{{ ' selected' if v|string == value|string }}>{{ t }}</option>{% endfor %}</select></label>
+{%- endmacro %}
+{% macro yes(name, label) -%}<label class="checkline"><input type="checkbox" name="{{ name }}" value="1"> <span>{{ label }}</span></label>{%- endmacro %}
+{% macro tool(name, cls='', id='') -%}
+<form class="tool {{ cls }}" enctype="multipart/form-data" data-tool="{{ name }}"{% if id %} id="{{ id }}"{% endif %} novalidate>
+{{ caller() }}
+<p class="tool-err" data-err role="alert" hidden></p></form>
+<div class="tool-out" data-out="{{ name }}" aria-live="polite"></div>
+{%- endmacro %}
+{% macro go(text, ic='sparkle', cls='') -%}<button class="btn {{ cls }}" type="submit">{{ icon(ic, 18) }} <span>{{ text }}</span></button>{%- endmacro %}
+{% macro post(action, back='') -%}<form method="post" action="{{ action }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ back or request.path }}">{{ caller() }}</form>{%- endmacro %}
+{% macro mic(target) -%}<button class="iconbtn miclike" type="button" data-mic="{{ target }}" aria-label="{{ L('Speak', 'बोलिए', 'بولیں') }}">{{ icon('mic', 18) }}</button>{%- endmacro %}
+{% macro speak(text) -%}<button class="chipbtn" type="button" data-speak="{{ text }}">{{ icon('speaker', 16) }} {{ L('Listen', 'सुनिए', 'سنیں') }}</button>{%- endmacro %}
+{% macro mark(title) -%}<button class="chipbtn" type="button" data-mark="{{ title }}">{{ icon('bookmark', 16) }} {{ L('Bookmark', 'बुकमार्क', 'بک مارک') }}</button>{%- endmacro %}
+{% macro share(text) -%}<a class="chipbtn" target="_blank" rel="noopener" href="{{ whatsapp(text) }}">{{ icon('whatsapp', 16) }} WhatsApp</a> <button class="chipbtn" type="button" data-copy="{{ text }}">{{ icon('share', 16) }} {{ L('Copy', 'कॉपी', 'کاپی') }}</button>{%- endmacro %}
+{% macro tel(n) -%}<a class="telpill" href="tel:{{ n }}">{{ icon('phone', 15) }} {{ n }}</a>{%- endmacro %}
+{% macro secref(s) -%}<a class="lawchip" href="/law/{{ s.act }}/{{ s.no }}"><b dir="ltr">{{ SHORT[s.act] }} {{ s.no }}</b> <span lang="en" dir="auto">{{ s.title|truncate(90) }}</span></a>{%- endmacro %}
+{% macro aibox(by) -%}<p class="msg-meta">{{ icon('sparkle', 14) }} {{ L('Written by', 'लिखा', 'لکھا') }} {{ by }}. {{ L('AI may be wrong. Check it against the law below.', 'AI ग़लत हो सकता है। नीचे क़ानून से मिलाइए।', 'AI غلط ہو سکتا ہے۔ نیچے قانون سے ملائیں۔') }}</p>{%- endmacro %}
+{% macro filefield(name, label) -%}<label class="field"><span>{{ label }}</span><input type="file" name="{{ name }}" accept=".pdf,.docx,.txt"><small class="muted">PDF, Word, TXT. {{ L('Up to 8 MB. Read in memory, never stored.', '8 MB तक। सिर्फ़ पढ़ी जाती है, रखी नहीं जाती।', '8 MB تک۔ صرف پڑھی جاتی ہے، رکھی نہیں جاتی۔') }}</small></label>{%- endmacro %}
+{% macro pager(res, size) -%}{% if res.total > size %}<nav class="row pager" aria-label="Pages">{% if res.page > 1 %}<a class="btn btn-small btn-ghost" href="{{ tab_url(page=res.page - 1) }}">{{ L('Back', 'पीछे', 'پیچھے') }}</a>{% endif %}<span class="muted">{{ L('Page', 'पेज', 'صفحہ') }} {{ res.page }} / {{ ((res.total + size - 1) // size) }}</span>{% if res.page * size < res.total %}<a class="btn btn-small btn-ghost" href="{{ tab_url(page=res.page + 1) }}">{{ L('Next', 'आगे', 'آگے') }}</a>{% endif %}</nav>{% endif %}{%- endmacro %}

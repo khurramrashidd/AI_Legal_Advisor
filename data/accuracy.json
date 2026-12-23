@@ -1,0 +1,3101 @@
+{
+ "new": {
+  "n": 30,
+  "with_section": 27,
+  "with_guide": 18,
+  "top3": 52,
+  "top7": 52,
+  "guide": 50,
+  "date": "2026-12-23",
+  "version": "1.0.0",
+  "rows": [
+   {
+    "q": "The washing machine stopped working in a week and the company says no warranty",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Police say come tomorrow, they are not writing my case",
+    "want": [
+     "BNSS 173",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "COI 226",
+     "COI 32",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My colleague makes dirty jokes about my body",
+    "want": [
+     "BNS 75",
+     "BNS 79",
+     "guide: posh"
+    ],
+    "got": [
+     "guide: posh",
+     "BNS 75",
+     "BNS 74",
+     "BNS 78",
+     "BNS 79",
+     "COI 243ZN",
+     "COI 240"
+    ],
+    "ok": true
+   },
+   {
+    "q": "I clicked a link and 20000 went from my account",
+    "want": [
+     "BNS 318",
+     "guide: cyber"
+    ],
+    "got": [
+     "COI 243J",
+     "COI 243Z",
+     "BNS 177",
+     "CPA 26",
+     "COI 150"
+    ],
+    "ok": false
+   },
+   {
+    "q": "A dog owner let his dog bite my son",
+    "want": [
+     "BNS 291"
+    ],
+    "got": [
+     "BNS 193",
+     "BSA 113",
+     "BSA 12",
+     "BSA 114",
+     "BNS 314"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Someone wrote bad words about my caste",
+    "want": [
+     "BNS 196",
+     "COI 17"
+    ],
+    "got": [
+     "BSA 49",
+     "COI 341",
+     "COI 46",
+     "COI 335",
+     "COI 330A"
+    ],
+    "ok": false
+   },
+   {
+    "q": "What papers do I need for a cheque case?",
+    "want": [
+     "guide: cheque"
+    ],
+    "got": [
+     "guide: cheque",
+     "BNS 318",
+     "BNSS 223",
+     "BSA 33",
+     "LIM 20"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My brother was killed in a fight",
+    "want": [
+     "BNS 103",
+     "BNS 105"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199",
+     "BNS 101",
+     "BNS 109"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Is it a crime to help someone run away from police?",
+    "want": [
+     "BNS 249",
+     "BNS 253"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 281",
+     "BNS 106",
+     "BNS 125",
+     "BNS 111",
+     "BNS 84"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Can the court ask me to pay my old mother every month?",
+    "want": [
+     "BNSS 144",
+     "guide: maintenance"
+    ],
+    "got": [
+     "guide: senior",
+     "BNSS 144",
+     "COI 41",
+     "BSA 92",
+     "BSA 93"
+    ],
+    "ok": false
+   },
+   {
+    "q": "The hospital did the operation on the wrong leg",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "BNS 125",
+     "guide: medical"
+    ],
+    "got": [
+     "guide: medical",
+     "CPA 2",
+     "BNS 271",
+     "BNS 272",
+     "CPA 35",
+     "CPA 69",
+     "BNS 106"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Boss is asking me to work 14 hours without extra pay",
+    "want": [
+     "guide: wages"
+    ],
+    "got": [
+     "guide: posh",
+     "BNS 75",
+     "BNS 74",
+     "BNS 78",
+     "BNS 79",
+     "BSA 153",
+     "BSA 152"
+    ],
+    "ok": false
+   },
+   {
+    "q": "How can I see the inspection report of our bridge?",
+    "want": [
+     "COI 19",
+     "guide: rti"
+    ],
+    "got": [
+     "BNSS 347",
+     "BNSS 230",
+     "COI 151",
+     "BNSS 177",
+     "BNSS 59"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Owner wants me to empty the flat in 2 days",
+    "want": [
+     "BNS 126",
+     "BNS 329",
+     "guide: eviction"
+    ],
+    "got": [
+     "guide: builder",
+     "CPA 35",
+     "CPA 69",
+     "BNS 316",
+     "BNS 357",
+     "BNS 193"
+    ],
+    "ok": false
+   },
+   {
+    "q": "The bill amount is more than the MRP",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 34",
+     "CPA 69",
+     "CPA 2",
+     "COI 197",
+     "COI 114"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is oral agreement valid in court?",
+    "want": [
+     "BSA 94",
+     "BSA 95"
+    ],
+    "got": [
+     "BSA 95",
+     "BSA 102",
+     "COI 363",
+     "BNSS 352",
+     "BSA 85"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A stranger keeps sending me messages though I said no",
+    "want": [
+     "BNS 78",
+     "guide: online_abuse"
+    ],
+    "got": [
+     "guide: posh",
+     "BNS 75",
+     "BNS 74",
+     "BNS 78",
+     "BNS 79",
+     "COI 86",
+     "COI 175"
+    ],
+    "ok": false
+   },
+   {
+    "q": "What if a witness changes his statement?",
+    "want": [
+     "BSA 157",
+     "BNS 229"
+    ],
+    "got": [
+     "guide: police_notice",
+     "BNSS 35",
+     "BNSS 179",
+     "BNSS 94",
+     "COI 20",
+     "BSA 160",
+     "BSA 125"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Who can arrest other than police?",
+    "want": [
+     "BNSS 40"
+    ],
+    "got": [
+     "guide: police_notice",
+     "BNSS 35",
+     "BNSS 179",
+     "BNSS 94",
+     "COI 20",
+     "BNSS 55",
+     "BNSS 32"
+    ],
+    "ok": false
+   },
+   {
+    "q": "My plot was sold with false papers",
+    "want": [
+     "BNS 336",
+     "BNS 338",
+     "BNS 318"
+    ],
+    "got": [
+     "BSA 33",
+     "BNS 335",
+     "BNS 234",
+     "BNS 233",
+     "BNS 246"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Punishment for making fake currency",
+    "want": [
+     "BNS 178"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 34",
+     "CPA 69",
+     "CPA 2",
+     "BNS 335",
+     "BNS 182"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Can I get compensation as a crime victim?",
+    "want": [
+     "BNSS 396"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 281",
+     "BNSS 396",
+     "BNS 106",
+     "BNS 125",
+     "BNSS 397"
+    ],
+    "ok": true
+   },
+   {
+    "q": "The bank refuses to close my loan account and sends goons",
+    "want": [
+     "BNS 351",
+     "BNS 308",
+     "guide: recovery"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503",
+     "COI 266",
+     "LIM 19"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Child marriage",
+    "want": [],
+    "got": [
+     "BSA 116",
+     "BNS 98",
+     "BNSS 219",
+     "BNS 83",
+     "BSA 128"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Duties of a citizen",
+    "want": [
+     "COI 51A"
+    ],
+    "got": [
+     "guide: senior",
+     "BNSS 144",
+     "COI 41",
+     "COI 51A",
+     "COI 44"
+    ],
+    "ok": true
+   },
+   {
+    "q": "मेरा पति मुझे खर्चा नहीं देता",
+    "want": [
+     "BNSS 144",
+     "guide: maintenance"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115"
+    ],
+    "ok": false
+   },
+   {
+    "q": "एक आदमी ने मुझे थप्पड़ मारा",
+    "want": [
+     "BNS 115",
+     "guide: fir"
+    ],
+    "got": [],
+    "ok": false
+   },
+   {
+    "q": "बिल्डर ने पैसा ले लिया पर घर नहीं दिया",
+    "want": [
+     "CPA 35",
+     "guide: builder"
+    ],
+    "got": [
+     "guide: builder",
+     "CPA 35",
+     "CPA 69",
+     "BNS 316"
+    ],
+    "ok": true
+   },
+   {
+    "q": "میرے ساتھ آن لائن فراڈ ہوا",
+    "want": [
+     "BNS 318",
+     "guide: cyber"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503"
+    ],
+    "ok": true
+   },
+   {
+    "q": "سڑک پر گاڑی نے ٹکر ماری",
+    "want": [
+     "BNS 281",
+     "BNS 106",
+     "BNS 125",
+     "guide: accident"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 281",
+     "BNS 106",
+     "BNS 125"
+    ],
+    "ok": true
+   }
+  ]
+ },
+ "old": {
+  "n": 168,
+  "with_section": 151,
+  "with_guide": 89,
+  "top3": 95,
+  "top7": 99,
+  "guide": 90,
+  "date": "2026-12-23",
+  "version": "1.0.0",
+  "rows": [
+   {
+    "q": "Police are refusing to register my FIR",
+    "want": [
+     "BNSS 173",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNSS 174",
+     "BNSS 175",
+     "BNS 199",
+     "BNSS 169"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Someone stole my mobile phone on the bus",
+    "want": [
+     "BNS 303",
+     "guide: lost"
+    ],
+    "got": [
+     "guide: lost",
+     "BNS 303",
+     "BNS 304",
+     "BNS 314",
+     "BNSS 173",
+     "BNSS 105"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My bike was stolen last night",
+    "want": [
+     "BNS 303",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 303",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199",
+     "BNS 317"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A man snatched my chain and ran away",
+    "want": [
+     "BNS 304"
+    ],
+    "got": [
+     "guide: lost",
+     "BNS 304",
+     "BNS 303",
+     "BNS 314",
+     "BNSS 173",
+     "BNS 84"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What is the punishment for murder?",
+    "want": [
+     "BNS 103"
+    ],
+    "got": [
+     "BNS 103",
+     "BNS 104",
+     "BNS 105",
+     "BNS 109",
+     "BNS 140"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What is the punishment for attempt to murder?",
+    "want": [
+     "BNS 109"
+    ],
+    "got": [
+     "BNS 103",
+     "BNS 109",
+     "BNS 104",
+     "BNS 105",
+     "BNS 110"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My husband and in-laws beat me for dowry",
+    "want": [
+     "BNS 85",
+     "guide: dv"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 115",
+     "BNS 85",
+     "BNS 117",
+     "BNS 86",
+     "BNSS 144"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is a police officer allowed to arrest me without a warrant?",
+    "want": [
+     "BNSS 35",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: arrest",
+     "COI 22",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38",
+     "BNSS 55"
+    ],
+    "ok": true
+   },
+   {
+    "q": "How soon must an arrested person be taken to a magistrate?",
+    "want": [
+     "BNSS 58",
+     "COI 22",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 58",
+     "COI 22",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38",
+     "BNSS 57"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can police arrest a woman at night?",
+    "want": [
+     "BNSS 43",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: police_notice",
+     "BNSS 35",
+     "BNSS 43",
+     "BNSS 179",
+     "BNSS 94",
+     "COI 20",
+     "BNSS 55"
+    ],
+    "ok": false
+   },
+   {
+    "q": "I want anticipatory bail",
+    "want": [
+     "BNSS 482",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 482",
+     "BNSS 478",
+     "COI 22",
+     "BNSS 480",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can I meet my lawyer during police questioning?",
+    "want": [
+     "BNSS 38",
+     "COI 22",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 38",
+     "COI 22",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 341"
+    ],
+    "ok": true
+   },
+   {
+    "q": "I lost 40000 rupees in a UPI fraud",
+    "want": [
+     "BNS 318",
+     "guide: cyber"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503",
+     "BSA 38"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Someone is pretending to be me and cheating people online",
+    "want": [
+     "BNS 319"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A fake police officer called me and said digital arrest",
+    "want": [
+     "BNS 204",
+     "guide: police_notice"
+    ],
+    "got": [
+     "guide: police_notice",
+     "BNS 204",
+     "BNSS 35",
+     "BNS 319",
+     "BNSS 179",
+     "BNSS 94",
+     "COI 20"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My landlord locked my room and threw me out",
+    "want": [
+     "BNS 126",
+     "BNS 329",
+     "guide: eviction"
+    ],
+    "got": [
+     "guide: eviction",
+     "BNS 126",
+     "LIM 67",
+     "BNS 329",
+     "BNS 351",
+     "BSA 112",
+     "COI 307"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Landlord is not returning my security deposit",
+    "want": [
+     "LIM 55",
+     "LIM 113",
+     "guide: deposit"
+    ],
+    "got": [
+     "guide: deposit",
+     "LIM 55",
+     "LIM 113",
+     "BNS 316",
+     "BSA 112",
+     "BNSS 323"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Company has not paid my salary for three months",
+    "want": [
+     "guide: wages"
+    ],
+    "got": [
+     "guide: wages",
+     "COI 23",
+     "BNS 146",
+     "COI 97",
+     "COI 186"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Online seller sent a broken phone and refuses refund",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "BNS 324",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What is the time limit for a consumer complaint?",
+    "want": [
+     "CPA 69",
+     "guide: consumer"
+    ],
+    "got": [
+     "CPA 69",
+     "CPA 35",
+     "CPA 17",
+     "CPA 38",
+     "CPA 8"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Which cases can the District Commission hear?",
+    "want": [
+     "CPA 34",
+     "guide: consumer"
+    ],
+    "got": [
+     "CPA 34",
+     "CPA 40",
+     "CPA 39",
+     "CPA 28",
+     "CPA 32"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Misleading advertisement by a company",
+    "want": [
+     "CPA 21",
+     "CPA 89",
+     "CPA 2"
+    ],
+    "got": [
+     "CPA 89",
+     "CPA 21",
+     "CPA 17",
+     "CPA 16",
+     "CPA 39"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Who can file a consumer complaint?",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "CPA 35",
+     "CPA 17",
+     "CPA 38",
+     "CPA 3",
+     "CPA 18"
+    ],
+    "ok": false
+   },
+   {
+    "q": "The builder has delayed my flat by two years",
+    "want": [
+     "CPA 35",
+     "guide: builder"
+    ],
+    "got": [
+     "guide: builder",
+     "CPA 35",
+     "CPA 69",
+     "BNS 316",
+     "LIM 11",
+     "BNS 224"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My boss keeps touching me at the office",
+    "want": [
+     "BNS 75",
+     "guide: posh"
+    ],
+    "got": [
+     "guide: posh",
+     "BNS 74",
+     "BNS 75",
+     "BNS 79",
+     "BNS 78"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A boy follows me to college every day",
+    "want": [
+     "BNS 78"
+    ],
+    "got": [
+     "BNS 78",
+     "BNS 141",
+     "CPA 105",
+     "COI 54",
+     "BNS 116"
+    ],
+    "ok": true
+   },
+   {
+    "q": "He is threatening to share my private photos",
+    "want": [
+     "BNS 351",
+     "BNS 308",
+     "guide: online_abuse"
+    ],
+    "got": [
+     "guide: recovery",
+     "BNS 356",
+     "BNS 351",
+     "BNS 77",
+     "BNS 79",
+     "BNS 308",
+     "BNS 352"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Somebody is spreading lies about me on Facebook",
+    "want": [
+     "BNS 356",
+     "guide: online_abuse"
+    ],
+    "got": [
+     "guide: online_abuse",
+     "BNS 356",
+     "BNS 77",
+     "BNS 78",
+     "BNS 351",
+     "BNS 308",
+     "BSA 105"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Someone secretly recorded a video of a woman changing clothes",
+    "want": [
+     "BNS 77"
+    ],
+    "got": [
+     "guide: online_abuse",
+     "BNS 77",
+     "BNS 78",
+     "BNS 351",
+     "BNS 308",
+     "BSA 63"
+    ],
+    "ok": true
+   },
+   {
+    "q": "He threatened to kill me",
+    "want": [
+     "BNS 351"
+    ],
+    "got": [
+     "guide: recovery",
+     "BNS 351",
+     "BNS 308",
+     "BNS 352",
+     "BNS 356",
+     "BNS 101"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Car hit my father and drove away",
+    "want": [
+     "BNS 106",
+     "BNS 281",
+     "guide: accident"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 281",
+     "BNS 106",
+     "BNS 125",
+     "BNS 84",
+     "BNS 114"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Death caused by rash driving",
+    "want": [
+     "BNS 106",
+     "guide: accident"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 106",
+     "BNS 281",
+     "BNS 125"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Doctor left a sponge inside after surgery",
+    "want": [
+     "CPA 35",
+     "BNS 106",
+     "guide: medical"
+    ],
+    "got": [
+     "guide: medical",
+     "CPA 2",
+     "CPA 35",
+     "CPA 69",
+     "BNS 106",
+     "BSA 7",
+     "BNSS 66"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My wife wants maintenance from me",
+    "want": [
+     "BNSS 144",
+     "guide: maintenance"
+    ],
+    "got": [
+     "guide: maintenance",
+     "BNSS 144",
+     "BNSS 145",
+     "BNSS 147",
+     "BNS 357"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My children do not take care of me, I am 70",
+    "want": [
+     "BNSS 144",
+     "guide: senior"
+    ],
+    "got": [
+     "guide: senior",
+     "BNSS 144",
+     "COI 41",
+     "COI 45"
+    ],
+    "ok": true
+   },
+   {
+    "q": "I gave my friend a loan and he is not returning it",
+    "want": [
+     "LIM 19",
+     "guide: lent"
+    ],
+    "got": [
+     "guide: lent",
+     "BNS 316",
+     "LIM 19",
+     "LIM 21",
+     "BNS 318"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Cheque returned by the bank for insufficient funds",
+    "want": [
+     "guide: cheque"
+    ],
+    "got": [
+     "guide: cheque",
+     "BNS 318",
+     "BNSS 223",
+     "BNSS 488",
+     "BNS 179"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Recovery agents are abusing me for EMI",
+    "want": [
+     "BNS 351",
+     "BNS 352",
+     "guide: recovery"
+    ],
+    "got": [
+     "guide: recovery",
+     "BNS 351",
+     "BNS 308",
+     "BNS 352",
+     "BNS 356",
+     "BSA 112",
+     "BSA 16"
+    ],
+    "ok": true
+   },
+   {
+    "q": "How do I get information from a government office?",
+    "want": [
+     "COI 19",
+     "guide: rti"
+    ],
+    "got": [
+     "guide: rti",
+     "COI 19",
+     "BNSS 174",
+     "BNSS 173"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is a WhatsApp chat valid evidence in court?",
+    "want": [
+     "BSA 63"
+    ],
+    "got": [
+     "guide: online_abuse",
+     "BNS 77",
+     "BSA 63",
+     "BNS 78",
+     "BNS 351",
+     "BNS 308",
+     "BSA 61"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is a confession made to police valid?",
+    "want": [
+     "BSA 23"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BSA 23",
+     "BSA 22",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Who has to prove the case?",
+    "want": [
+     "BSA 104",
+     "BSA 105"
+    ],
+    "got": [
+     "BSA 104",
+     "BSA 105",
+     "BSA 46",
+     "BSA 107",
+     "BSA 161"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What is a dying declaration?",
+    "want": [
+     "BSA 26"
+    ],
+    "got": [
+     "BSA 26",
+     "BSA 107",
+     "BSA 158",
+     "BNSS 486",
+     "BNS 237"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Right to equality",
+    "want": [
+     "COI 14"
+    ],
+    "got": [
+     "COI 14",
+     "COI 13",
+     "COI 11",
+     "COI 34",
+     "COI 16"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Freedom of speech and expression",
+    "want": [
+     "COI 19"
+    ],
+    "got": [
+     "guide: rti",
+     "COI 19",
+     "COI 301"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Right to life and personal liberty",
+    "want": [
+     "COI 21"
+    ],
+    "got": [
+     "COI 21",
+     "BNS 125",
+     "BNS 104",
+     "BNS 169",
+     "COI 10"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Free education for children",
+    "want": [
+     "COI 21A"
+    ],
+    "got": [
+     "guide: senior",
+     "BNSS 144",
+     "COI 41",
+     "COI 45",
+     "COI 21A"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can I go straight to the Supreme Court for my fundamental rights?",
+    "want": [
+     "COI 32"
+    ],
+    "got": [
+     "COI 32",
+     "COI 14",
+     "COI 21",
+     "COI 13",
+     "COI 131"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is untouchability a crime?",
+    "want": [
+     "COI 17"
+    ],
+    "got": [
+     "BNS 74",
+     "BNS 75",
+     "COI 17",
+     "BNS 112",
+     "BNS 111"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Free legal aid in the Constitution",
+    "want": [
+     "COI 39A"
+    ],
+    "got": [
+     "COI 39A",
+     "COI 163",
+     "COI 25",
+     "COI 144",
+     "BNSS 32"
+    ],
+    "ok": true
+   },
+   {
+    "q": "IPC 420 in the new law",
+    "want": [
+     "BNS 318"
+    ],
+    "got": [
+     "BNS 318",
+     "COI 2",
+     "BNSS 410",
+     "BSA 169",
+     "COI 3"
+    ],
+    "ok": true
+   },
+   {
+    "q": "IPC 302",
+    "want": [
+     "BNS 103"
+    ],
+    "got": [
+     "BNS 103",
+     "BNSS 303",
+     "COI 307",
+     "BNSS 305",
+     "COI 303"
+    ],
+    "ok": true
+   },
+   {
+    "q": "IPC 498A new section",
+    "want": [
+     "BNS 85",
+     "BNS 86"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115"
+    ],
+    "ok": true
+   },
+   {
+    "q": "CrPC 438",
+    "want": [
+     "BNSS 482"
+    ],
+    "got": [
+     "BNSS 482",
+     "BNSS 439",
+     "BNSS 507"
+    ],
+    "ok": true
+   },
+   {
+    "q": "CrPC 125",
+    "want": [
+     "BNSS 144"
+    ],
+    "got": [
+     "BNSS 144",
+     "BNSS 138",
+     "BNSS 143",
+     "BNSS 364",
+     "COI 374"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Punishment for kidnapping a child",
+    "want": [
+     "BNS 137",
+     "BNS 97"
+    ],
+    "got": [
+     "BNS 137",
+     "BNS 138",
+     "BSA 39",
+     "BNS 97",
+     "BNS 139"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Somebody forged my signature on a document",
+    "want": [
+     "BNS 336",
+     "BNS 338",
+     "BNS 335"
+    ],
+    "got": [
+     "BNS 336",
+     "BNS 338",
+     "BNS 340",
+     "BNS 339",
+     "BSA 65"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Giving false evidence in court",
+    "want": [
+     "BNS 227",
+     "BNS 229"
+    ],
+    "got": [
+     "BNS 231",
+     "BNSS 383",
+     "BNS 227",
+     "BNS 230",
+     "BNS 238"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What is self defence in law?",
+    "want": [
+     "BNS 34",
+     "BNS 35",
+     "BNS 37"
+    ],
+    "got": [
+     "BNS 34",
+     "BNS 35",
+     "BNS 38",
+     "BNSS 270",
+     "BNSS 256"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Five people beat me together",
+    "want": [
+     "BNS 115",
+     "BNS 189",
+     "BNS 117",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 115",
+     "BNS 117",
+     "BNS 189",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Acid attack punishment",
+    "want": [
+     "BNS 124"
+    ],
+    "got": [
+     "BNS 124",
+     "BNSS 43",
+     "BNS 38",
+     "BNS 57",
+     "BNS 36"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Marrying again while the first wife is alive",
+    "want": [
+     "BNS 82"
+    ],
+    "got": [
+     "BNS 82",
+     "BSA 110",
+     "BSA 111",
+     "BNS 91",
+     "BNS 84"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Time limit to recover rent",
+    "want": [
+     "LIM 52"
+    ],
+    "got": [
+     "guide: lent",
+     "LIM 19",
+     "LIM 52",
+     "LIM 67",
+     "LIM 21",
+     "BNS 316",
+     "BNS 318"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Time limit to get back my land from someone who occupied it",
+    "want": [
+     "LIM 65",
+     "LIM 64"
+    ],
+    "got": [
+     "BNS 193",
+     "BNSS 166",
+     "COI 31A",
+     "BNSS 164",
+     "LIM 108"
+    ],
+    "ok": false
+   },
+   {
+    "q": "पुलिस FIR नहीं लिख रही",
+    "want": [
+     "BNSS 173",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNSS 174",
+     "BNSS 175",
+     "BNS 199",
+     "BNSS 169"
+    ],
+    "ok": true
+   },
+   {
+    "q": "मेरे साथ UPI से ठगी हुई",
+    "want": [
+     "BNS 318",
+     "guide: cyber"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503"
+    ],
+    "ok": true
+   },
+   {
+    "q": "पति मारता है और दहेज माँगता है",
+    "want": [
+     "BNS 85",
+     "guide: dv"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115",
+     "BSA 118"
+    ],
+    "ok": true
+   },
+   {
+    "q": "तीन महीने से वेतन नहीं मिला",
+    "want": [
+     "guide: wages"
+    ],
+    "got": [
+     "guide: wages",
+     "COI 23",
+     "BNS 146"
+    ],
+    "ok": true
+   },
+   {
+    "q": "मकान मालिक घर खाली करा रहा है",
+    "want": [
+     "BNS 126",
+     "BNS 329",
+     "guide: eviction"
+    ],
+    "got": [
+     "guide: eviction",
+     "BNS 126",
+     "BNS 329",
+     "BNS 351",
+     "LIM 67"
+    ],
+    "ok": true
+   },
+   {
+    "q": "गिरफ्तारी के बाद जमानत कैसे मिलेगी",
+    "want": [
+     "BNSS 478",
+     "BNSS 480",
+     "BNSS 482",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 478",
+     "BNSS 482",
+     "COI 22",
+     "BNSS 480",
+     "BNSS 47",
+     "BNSS 35",
+     "BNSS 36"
+    ],
+    "ok": true
+   },
+   {
+    "q": "हत्या की सज़ा क्या है",
+    "want": [
+     "BNS 103"
+    ],
+    "got": [
+     "BNS 103",
+     "BNS 104",
+     "BNS 109",
+     "BNS 105",
+     "BNS 101"
+    ],
+    "ok": true
+   },
+   {
+    "q": "चोरी की सज़ा",
+    "want": [
+     "BNS 303"
+    ],
+    "got": [
+     "guide: lost",
+     "BNS 303",
+     "BNS 304",
+     "BNS 314",
+     "BNSS 173",
+     "BNS 307"
+    ],
+    "ok": true
+   },
+   {
+    "q": "پولیس FIR نہیں لکھ رہی",
+    "want": [
+     "BNSS 173",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNSS 174",
+     "BNSS 175",
+     "BNS 199",
+     "BNSS 169"
+    ],
+    "ok": true
+   },
+   {
+    "q": "میرا موبائل چوری ہو گیا",
+    "want": [
+     "BNS 303",
+     "guide: lost"
+    ],
+    "got": [
+     "guide: lost",
+     "BNS 303",
+     "BNS 304",
+     "BNS 314",
+     "BNSS 173",
+     "BNS 307"
+    ],
+    "ok": true
+   },
+   {
+    "q": "شوہر مارتا ہے اور جہیز مانگتا ہے",
+    "want": [
+     "BNS 85",
+     "guide: dv"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115",
+     "BSA 118"
+    ],
+    "ok": true
+   },
+   {
+    "q": "میری تنخواہ نہیں ملی",
+    "want": [
+     "guide: wages"
+    ],
+    "got": [
+     "guide: wages",
+     "COI 23",
+     "BNS 146"
+    ],
+    "ok": true
+   },
+   {
+    "q": "چیک باؤنس ہو گیا",
+    "want": [
+     "guide: cheque"
+    ],
+    "got": [
+     "guide: cheque",
+     "BNS 318",
+     "BNSS 223"
+    ],
+    "ok": true
+   },
+   {
+    "q": "ضمانت کیسے ملے گی",
+    "want": [
+     "BNSS 478",
+     "BNSS 480",
+     "BNSS 482",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 478",
+     "BNSS 482",
+     "COI 22",
+     "BNSS 480",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My neighbour entered my house at night without permission",
+    "want": [
+     "BNS 329",
+     "BNS 331",
+     "BNS 332"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 329",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199",
+     "BNS 73"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Police kept my brother in the station for three days without court",
+    "want": [
+     "BNSS 58",
+     "COI 22",
+     "guide: arrest"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 58",
+     "COI 22",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A shop sold me an expired medicine",
+    "want": [
+     "CPA 2",
+     "CPA 35",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: medical",
+     "CPA 2",
+     "CPA 35",
+     "BNS 275",
+     "CPA 69",
+     "BNS 106"
+    ],
+    "ok": false
+   },
+   {
+    "q": "My employer is holding my last two months wages after I resigned",
+    "want": [
+     "guide: wages"
+    ],
+    "got": [
+     "guide: wages",
+     "COI 23",
+     "BNS 146",
+     "COI 62",
+     "COI 319"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Someone opened a bank loan using my Aadhaar and PAN",
+    "want": [
+     "BNS 319",
+     "BNS 318",
+     "guide: cyber"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 319",
+     "BNS 318",
+     "BNSS 173",
+     "BNSS 503"
+    ],
+    "ok": true
+   },
+   {
+    "q": "How do I file an appeal if my RTI is ignored?",
+    "want": [
+     "guide: rti"
+    ],
+    "got": [
+     "guide: rti",
+     "COI 19",
+     "CPA 24",
+     "BNSS 415"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My brothers sold our father's land without giving me a share",
+    "want": [
+     "LIM 110",
+     "COI 300A",
+     "guide: inherit"
+    ],
+    "got": [
+     "guide: inherit",
+     "COI 300A",
+     "LIM 65",
+     "LIM 110",
+     "BNSS 220",
+     "BNS 193"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Airline cancelled my flight and gives no refund",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 38",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A truck hit my scooter and broke my leg",
+    "want": [
+     "BNS 281",
+     "BNS 125",
+     "guide: accident"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 281",
+     "BNS 106",
+     "BNS 125",
+     "BNS 114",
+     "BNS 115"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Punishment for robbery with a knife",
+    "want": [
+     "BNS 309",
+     "BNS 311",
+     "BNS 312"
+    ],
+    "got": [
+     "BNS 309",
+     "BNS 312",
+     "BNS 311",
+     "BNS 313",
+     "BNS 56"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What does the law say about gang rape?",
+    "want": [
+     "BNS 70"
+    ],
+    "got": [
+     "BNS 63",
+     "BNS 64",
+     "BNS 70",
+     "BNS 313",
+     "BSA 120"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can the police search my home without a warrant?",
+    "want": [
+     "BNSS 185"
+    ],
+    "got": [
+     "guide: arrest",
+     "COI 22",
+     "BNSS 185",
+     "BNSS 103",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My ex-boyfriend made a fake Instagram account of me",
+    "want": [
+     "BNS 78",
+     "BNS 79",
+     "BNS 356",
+     "guide: online_abuse"
+    ],
+    "got": [
+     "guide: online_abuse",
+     "BNS 77",
+     "BNS 78",
+     "BNS 351",
+     "BNS 308",
+     "BNS 335",
+     "BNS 336"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Dowry death law",
+    "want": [
+     "BNS 80"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115",
+     "BSA 118",
+     "BNS 80"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can I record a phone call and use it as proof?",
+    "want": [
+     "BSA 63"
+    ],
+    "got": [
+     "BSA 63",
+     "BSA 67",
+     "BNSS 330",
+     "BSA 25",
+     "BSA 66"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is sedition still a crime?",
+    "want": [
+     "BNS 152"
+    ],
+    "got": [
+     "BNS 152",
+     "BNS 197",
+     "COI 51A",
+     "BNS 112",
+     "BNS 111"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My tenant has not paid rent for six months",
+    "want": [
+     "LIM 52",
+     "LIM 67"
+    ],
+    "got": [
+     "guide: eviction",
+     "LIM 67",
+     "BNS 126",
+     "LIM 52",
+     "BNS 329",
+     "BNS 351"
+    ],
+    "ok": true
+   },
+   {
+    "q": "How many days until charge sheet must be filed?",
+    "want": [
+     "BNSS 187",
+     "BNSS 193"
+    ],
+    "got": [
+     "BNSS 193",
+     "BNSS 187",
+     "BNSS 236",
+     "BNSS 241",
+     "BNSS 234"
+    ],
+    "ok": true
+   },
+   {
+    "q": "I was cheated by a job agency that took money for a fake job",
+    "want": [
+     "BNS 318"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "BNS 318",
+     "BNS 316",
+     "CPA 34",
+     "CPA 69",
+     "CPA 2"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Protection from being punished twice for the same offence",
+    "want": [
+     "COI 20",
+     "BNSS 337"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 34",
+     "CPA 69",
+     "CPA 2",
+     "COI 20",
+     "BNSS 242"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Religious freedom in India",
+    "want": [
+     "COI 25"
+    ],
+    "got": [
+     "COI 26",
+     "COI 28",
+     "COI 25",
+     "COI 27",
+     "COI 301"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can a child of 6 be punished for a crime?",
+    "want": [
+     "BNS 20"
+    ],
+    "got": [
+     "BNS 20",
+     "BNS 21",
+     "BNS 112",
+     "BNS 111",
+     "BNS 96"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Loan app is sending my photos to my contacts",
+    "want": [
+     "BNS 351",
+     "BNS 308",
+     "BNS 356",
+     "guide: recovery"
+    ],
+    "got": [
+     "guide: recovery",
+     "BNS 356",
+     "BNS 351",
+     "BNS 77",
+     "BNS 79",
+     "BNS 308",
+     "BNS 352"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My father was cheated by a man selling the same plot twice",
+    "want": [
+     "BNS 318"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Hospital refuses to give me my reports",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: medical"
+    ],
+    "got": [
+     "guide: medical",
+     "CPA 2",
+     "BNS 271",
+     "BNS 272",
+     "CPA 35",
+     "CPA 69",
+     "BNS 106"
+    ],
+    "ok": true
+   },
+   {
+    "q": "मेरी बहन को ससुराल वाले परेशान करते हैं",
+    "want": [
+     "BNS 85",
+     "guide: dv"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115"
+    ],
+    "ok": true
+   },
+   {
+    "q": "दुकानदार खराब मोबाइल वापस नहीं ले रहा",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "सड़क दुर्घटना में पिता की मौत हो गई",
+    "want": [
+     "BNS 106",
+     "guide: accident"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 281",
+     "BNS 106",
+     "BNS 125"
+    ],
+    "ok": true
+   },
+   {
+    "q": "دکاندار نے خراب سامان دیا",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "مجھے پولیس نے تھانے بلایا ہے",
+    "want": [
+     "BNSS 35",
+     "BNSS 179",
+     "guide: police_notice"
+    ],
+    "got": [
+     "guide: police_notice",
+     "BNSS 179",
+     "BNSS 35",
+     "BNSS 94",
+     "COI 20"
+    ],
+    "ok": true
+   },
+   {
+    "q": "The electricity board cut my supply without notice",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My uncle is not leaving our house after we asked him to go",
+    "want": [
+     "BNS 329",
+     "LIM 65"
+    ],
+    "got": [
+     "guide: inherit",
+     "LIM 65",
+     "COI 300A",
+     "BNS 329",
+     "LIM 110"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A classmate posted my edited photo in a WhatsApp group",
+    "want": [
+     "BNS 356",
+     "BNS 79",
+     "BNS 77",
+     "guide: online_abuse"
+    ],
+    "got": [
+     "guide: online_abuse",
+     "BNS 356",
+     "BNS 77",
+     "BNS 79",
+     "BNS 78",
+     "BNS 351",
+     "BNS 308"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Company says I must pay two lakh if I leave before two years",
+    "want": [
+     "guide: fired"
+    ],
+    "got": [
+     "BNSS 395",
+     "LIM 118",
+     "LIM 133",
+     "LIM 130",
+     "COI 136"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Police did not give me a copy of the FIR",
+    "want": [
+     "BNSS 173",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNSS 174",
+     "BNSS 175",
+     "BNS 199",
+     "BNSS 169"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My car was towed and I got a fine I do not agree with",
+    "want": [
+     "guide: traffic"
+    ],
+    "got": [
+     "guide: traffic",
+     "BNS 281",
+     "BNS 252",
+     "CPA 35"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Coaching institute is not refunding my fees",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Someone threw stones at my house and broke the windows",
+    "want": [
+     "BNS 324"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 324",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199",
+     "BNS 330"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can a wife ask for money from her husband without divorce?",
+    "want": [
+     "BNSS 144",
+     "guide: maintenance"
+    ],
+    "got": [
+     "guide: maintenance",
+     "BNSS 144",
+     "BNS 85",
+     "BNSS 145",
+     "BNSS 147",
+     "BNS 67"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My husband has thrown me out of the house",
+    "want": [
+     "BNS 85",
+     "guide: dv"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115",
+     "BSA 126"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What happens if I miss the court date on bail?",
+    "want": [
+     "BNSS 491",
+     "BNS 269",
+     "BNSS 492"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 478",
+     "BNSS 482",
+     "COI 22",
+     "BNSS 480",
+     "BNSS 491",
+     "BNSS 35",
+     "BNSS 36"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can the judge give bail on a Sunday to a sick woman?",
+    "want": [
+     "BNSS 480"
+    ],
+    "got": [
+     "guide: arrest",
+     "BNSS 478",
+     "BNSS 482",
+     "COI 22",
+     "BNSS 480",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38"
+    ],
+    "ok": true
+   },
+   {
+    "q": "I found a wallet on the road and kept the money",
+    "want": [
+     "BNS 314"
+    ],
+    "got": [
+     "guide: arrest",
+     "COI 22",
+     "BNS 314",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38",
+     "BNSS 499"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My son was beaten by his teacher",
+    "want": [
+     "BNS 115"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 115",
+     "BNS 117",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "The bank deducted money twice for one payment",
+    "want": [
+     "CPA 35",
+     "CPA 2"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A man touched my daughter on the bus",
+    "want": [
+     "BNS 74",
+     "BNS 75"
+    ],
+    "got": [
+     "guide: posh",
+     "BNS 74",
+     "BNS 75",
+     "BNS 79",
+     "BNS 78"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is it legal to protest peacefully?",
+    "want": [
+     "COI 19"
+    ],
+    "got": [
+     "guide: rti",
+     "COI 19",
+     "LIM 39"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Who appoints the Governor of a State?",
+    "want": [
+     "COI 155"
+    ],
+    "got": [
+     "COI 155",
+     "COI 153",
+     "COI 157",
+     "COI 158",
+     "COI 165"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can a law be made against fundamental rights?",
+    "want": [
+     "COI 13"
+    ],
+    "got": [
+     "COI 32",
+     "COI 14",
+     "COI 21",
+     "COI 13",
+     "COI 51A"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Fine for spitting or dirt spreading disease",
+    "want": [
+     "BNS 271",
+     "BNS 272",
+     "BNS 270"
+    ],
+    "got": [
+     "guide: traffic",
+     "BNS 281",
+     "BNS 271",
+     "BNS 272"
+    ],
+    "ok": true
+   },
+   {
+    "q": "I gave 5 lakh to an agent for a visa and he has disappeared",
+    "want": [
+     "BNS 318",
+     "BNS 316"
+    ],
+    "got": [
+     "guide: lent",
+     "BNS 318",
+     "BNS 316",
+     "LIM 19",
+     "LIM 21"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My employer did not deposit my PF",
+    "want": [
+     "guide: wages"
+    ],
+    "got": [
+     "guide: wages",
+     "COI 23",
+     "BNS 146",
+     "BNSS 490",
+     "COI 284"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can I get the CCTV footage accepted in court?",
+    "want": [
+     "BSA 63"
+    ],
+    "got": [
+     "BSA 63",
+     "BSA 61",
+     "BSA 86",
+     "BSA 93",
+     "BNS 241"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Contractor took advance and left my house half built",
+    "want": [
+     "CPA 35",
+     "BNS 316",
+     "BNS 318",
+     "LIM 55"
+    ],
+    "got": [
+     "guide: wages",
+     "COI 23",
+     "BNS 318",
+     "BNS 316",
+     "BNS 146"
+    ],
+    "ok": true
+   },
+   {
+    "q": "The other driver was drunk and injured me",
+    "want": [
+     "BNS 125",
+     "BNS 281",
+     "guide: accident"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 125",
+     "BNS 281",
+     "BNS 355",
+     "BNS 115",
+     "BNS 106"
+    ],
+    "ok": true
+   },
+   {
+    "q": "मुझे ऑफिस में बॉस परेशान करता है और छूता है",
+    "want": [
+     "BNS 75",
+     "guide: posh"
+    ],
+    "got": [
+     "guide: posh",
+     "BNS 74",
+     "BNS 75",
+     "BNS 78",
+     "BNS 79"
+    ],
+    "ok": true
+   },
+   {
+    "q": "भाई ने पिता की जमीन अपने नाम कर ली",
+    "want": [
+     "LIM 110",
+     "COI 300A",
+     "BNS 318",
+     "guide: inherit"
+    ],
+    "got": [
+     "guide: inherit",
+     "LIM 110",
+     "COI 300A",
+     "LIM 65"
+    ],
+    "ok": true
+   },
+   {
+    "q": "ऑनलाइन सामान मँगाया पर नकली निकला",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 34",
+     "CPA 69",
+     "CPA 2"
+    ],
+    "ok": true
+   },
+   {
+    "q": "بینک سے پیسے خود بخود کٹ گئے",
+    "want": [
+     "guide: cyber"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503"
+    ],
+    "ok": true
+   },
+   {
+    "q": "میرے بیٹے میری دیکھ بھال نہیں کرتے",
+    "want": [
+     "BNSS 144",
+     "guide: senior"
+    ],
+    "got": [
+     "guide: senior",
+     "BNSS 144",
+     "COI 41"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My mobile was repaired badly and the shop will not fix it",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Security guard at a mall slapped me",
+    "want": [
+     "BNS 115",
+     "guide: fir"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 115",
+     "BNS 117",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "A relative borrowed my gold jewellery and says he lost it",
+    "want": [
+     "BNS 316",
+     "LIM 55"
+    ],
+    "got": [
+     "guide: lent",
+     "LIM 19",
+     "LIM 21",
+     "BNS 316",
+     "BNS 318",
+     "BNS 85",
+     "BNSS 378"
+    ],
+    "ok": true
+   },
+   {
+    "q": "How do I complain about a police officer who asked for money?",
+    "want": [
+     "BNS 199",
+     "BNS 198",
+     "BNSS 175"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199",
+     "BNSS 191",
+     "BNSS 37"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Factory did not pay us overtime",
+    "want": [
+     "guide: wages"
+    ],
+    "got": [
+     "guide: wages",
+     "COI 23",
+     "BNS 146",
+     "COI 24",
+     "BNSS 400"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Somebody hacked my Facebook and is asking my friends for money",
+    "want": [
+     "BNS 319",
+     "BNS 318",
+     "guide: cyber"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503",
+     "BNSS 378",
+     "BNSS 48"
+    ],
+    "ok": true
+   },
+   {
+    "q": "The bus driver was on his phone and hit a wall, I was hurt",
+    "want": [
+     "BNS 125",
+     "BNS 281",
+     "guide: accident"
+    ],
+    "got": [
+     "guide: accident",
+     "BNS 125",
+     "BNS 281",
+     "BNS 115",
+     "BNS 106"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can I refuse to answer police questions?",
+    "want": [
+     "COI 20",
+     "BNSS 180"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "COI 20",
+     "BNSS 180",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My wife left home and took our child",
+    "want": [
+     "BNSS 144",
+     "guide: maintenance"
+    ],
+    "got": [
+     "guide: dv",
+     "BNS 85",
+     "BNS 86",
+     "BNSS 144",
+     "BNS 115",
+     "BSA 126",
+     "BNS 67"
+    ],
+    "ok": false
+   },
+   {
+    "q": "Panchayat office will not tell me how the money was spent",
+    "want": [
+     "COI 19",
+     "guide: rti"
+    ],
+    "got": [
+     "guide: rti",
+     "COI 19",
+     "COI 243H",
+     "COI 243K"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Two boys on a bike grabbed my mother's purse",
+    "want": [
+     "BNS 304"
+    ],
+    "got": [
+     "BNS 304",
+     "BNS 141",
+     "COI 363A",
+     "COI 350A",
+     "BSA 116"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Society is not letting me rent my flat to bachelors",
+    "want": [],
+    "got": [
+     "guide: builder",
+     "CPA 35",
+     "CPA 69",
+     "BNS 316",
+     "LIM 52",
+     "BNSS 342"
+    ],
+    "ok": true
+   },
+   {
+    "q": "What is the punishment for spreading fake news?",
+    "want": [
+     "BNS 353",
+     "BNS 197"
+    ],
+    "got": [
+     "guide: online_abuse",
+     "BNS 77",
+     "BNS 353",
+     "BNS 78",
+     "BNS 351",
+     "BNS 308",
+     "BNS 335"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Judge gave the order without hearing me",
+    "want": [],
+    "got": [
+     "guide: arrest",
+     "COI 22",
+     "BNSS 35",
+     "BNSS 36",
+     "BNSS 38",
+     "BSA 168",
+     "BNSS 449"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Is my consent needed for a DNA test?",
+    "want": [
+     "BNSS 52",
+     "BNSS 53",
+     "BSA 39",
+     "COI 20"
+    ],
+    "got": [
+     "BSA 39",
+     "BNS 89",
+     "BNS 28",
+     "BSA 120",
+     "BNS 26"
+    ],
+    "ok": true
+   },
+   {
+    "q": "The gym closed down after I paid for one year",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Landlord raised rent by half and says leave tomorrow",
+    "want": [
+     "guide: eviction"
+    ],
+    "got": [
+     "guide: eviction",
+     "BNS 126",
+     "BNS 329",
+     "BNS 351",
+     "LIM 67",
+     "LIM 52",
+     "BSA 112"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Man pretends to be a doctor in our village",
+    "want": [
+     "BNS 319",
+     "BNS 318",
+     "BNS 125"
+    ],
+    "got": [
+     "guide: medical",
+     "CPA 2",
+     "BNS 319",
+     "CPA 35",
+     "CPA 69",
+     "BNS 106",
+     "COI 40"
+    ],
+    "ok": true
+   },
+   {
+    "q": "My cousin put my signature on the sale papers",
+    "want": [
+     "BNS 336",
+     "BNS 338"
+    ],
+    "got": [
+     "BNS 336",
+     "BNS 338",
+     "BNS 294",
+     "BSA 66",
+     "BSA 87"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Employee stole cash from my shop",
+    "want": [
+     "BNS 306",
+     "BNS 303"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 303",
+     "CPA 35",
+     "CPA 2",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Seller delivered stone instead of phone",
+    "want": [
+     "CPA 35",
+     "CPA 2",
+     "guide: consumer"
+    ],
+    "got": [
+     "guide: consumer",
+     "CPA 35",
+     "CPA 2",
+     "BNS 324",
+     "CPA 34",
+     "CPA 69"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Police took my phone and are not giving it back",
+    "want": [
+     "BNSS 503",
+     "BNSS 106"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNSS 106",
+     "BNSS 503",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Can I marry a person from another religion?",
+    "want": [
+     "COI 21"
+    ],
+    "got": [
+     "COI 27",
+     "COI 25",
+     "COI 325",
+     "COI 26",
+     "COI 301"
+    ],
+    "ok": false
+   },
+   {
+    "q": "My daughter was refused admission because of caste",
+    "want": [
+     "COI 15",
+     "COI 29"
+    ],
+    "got": [
+     "BSA 19",
+     "COI 15",
+     "COI 341",
+     "BSA 15",
+     "COI 46"
+    ],
+    "ok": true
+   },
+   {
+    "q": "Appeal time after a civil decree",
+    "want": [
+     "LIM 116"
+    ],
+    "got": [
+     "LIM 116",
+     "LIM 123",
+     "COI 133",
+     "LIM 136",
+     "LIM 129"
+    ],
+    "ok": true
+   },
+   {
+    "q": "पड़ोसी ने मेरी दीवार तोड़ दी",
+    "want": [
+     "BNS 324"
+    ],
+    "got": [
+     "guide: fir",
+     "BNSS 173",
+     "BNS 324",
+     "BNSS 175",
+     "BNSS 174",
+     "BNS 199"
+    ],
+    "ok": true
+   },
+   {
+    "q": "बैंक वाले रोज़ घर आकर धमकाते हैं",
+    "want": [
+     "BNS 351",
+     "guide: recovery"
+    ],
+    "got": [
+     "guide: cyber",
+     "BNS 318",
+     "BNS 351",
+     "BNS 319",
+     "BNSS 173",
+     "BNSS 503"
+    ],
+    "ok": false
+   },
+   {
+    "q": "मेरा पासपोर्ट गुम हो गया",
+    "want": [
+     "guide: lost"
+    ],
+    "got": [
+     "guide: lost",
+     "BNS 303",
+     "BNS 304",
+     "BNS 314",
+     "BNSS 173"
+    ],
+    "ok": true
+   },
+   {
+    "q": "ڈاکٹر نے غلط آپریشن کیا",
+    "want": [
+     "CPA 35",
+     "BNS 106",
+     "guide: medical"
+    ],
+    "got": [
+     "guide: medical",
+     "CPA 2",
+     "CPA 35",
+     "CPA 69",
+     "BNS 106"
+    ],
+    "ok": true
+   },
+   {
+    "q": "مالک نے بغیر نوٹس نوکری سے نکال دیا",
+    "want": [
+     "guide: fired"
+    ],
+    "got": [
+     "guide: fired",
+     "LIM 55"
+    ],
+    "ok": true
+   }
+  ]
+ }
+}

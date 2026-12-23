@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% import "_ui.html" as ui with context %}{% from "_icons.html" import icon %}
+{% block title %}{{ L('Court words explained', 'अदालती शब्दों के मतलब', 'عدالتی الفاظ کے معنی') }}{% endblock %}
+{% block content %}{{ ui.head(L('Court words explained', 'अदालती शब्दों के मतलब', 'عدالتی الفاظ کے معنی'), '', 'abc') }}<div class="wrap narrow section"><input class="grow wide" type="search" data-filter="#wordlist" placeholder="{{ L('Find a word', 'शब्द ढूँढें', 'لفظ ڈھونڈیں') }}" aria-label="{{ L('Find a word', 'शब्द ढूँढें', 'لفظ ڈھونڈیں') }}"><dl class="wordlist" id="wordlist">{% for w, m in R.WORDS|sort(attribute=0) %}<div><dt lang="en" dir="ltr">{{ w }}</dt><dd>{{ tr(m) }}</dd></div>{% endfor %}</dl></div>{% endblock %}
