@@ -1,21 +1,17 @@
-MIT License
+Copyright (c) 2026 Ibtidaa Tech. All rights reserved.
+https://ibtidaatech.com   ibtidaatech@gmail.com
 
-Copyright (c) 2026 Khurram Rashid, Ibtidaa Tech
+NyayDost, including its source code, text, design and logo, belongs to Ibtidaa Tech.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may read this code on GitHub. You may not copy, change, publish, sell or
+use it, in whole or in part, without written permission from Ibtidaa Tech.
+Rights that GitHub's Terms of Service give to its users are not affected.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Work by others that is included here keeps its own licence, such as libraries,
+fonts, data and models. See the credits in README.md and the licence files kept
+beside that work.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Earlier versions were published under the MIT License. Copies received under
+it keep that licence. It does not cover later versions.
+
+The software is provided as is, without warranty of any kind.

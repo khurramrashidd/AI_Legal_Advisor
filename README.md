@@ -2,7 +2,7 @@
 <h1 align="center">NyayDost</h1>
 <p align="center"><b>Indian law in plain words</b><br>by <a href="https://ibtidaatech.com">Ibtidaa Tech</a></p>
 <p align="center"><a href="https://ai-legal-advisor-rha6.onrender.com"><b>Open the live site</b></a> (free server: the first load can take a minute)</p>
-<p align="center"><img alt="SDG 16" src="https://img.shields.io/badge/SDG%2016-Justice%20for%20all-00689D"> <img alt="Python" src="https://img.shields.io/badge/Python-3.11%20to%203.13-0F4784"> <img alt="License" src="https://img.shields.io/badge/code-MIT-F2A93B"></p>
+<p align="center"><img alt="SDG 16" src="https://img.shields.io/badge/SDG%2016-Justice%20for%20all-00689D"> <img alt="Python" src="https://img.shields.io/badge/Python-3.11%20to%203.13-0F4784"> <img alt="License" src="https://img.shields.io/badge/code-All%20rights%20reserved-F2A93B"></p>
 
 ![Home](docs/screenshots/home.jpg)
 
@@ -85,6 +85,9 @@ JSON API without a key: see [/developers](https://ai-legal-advisor-rha6.onrender
 | Guides, notes, documents, summaries | Ibtidaa Tech. No headnote or summary of any law report is copied. |
 | Fonts | Noto, SIL Open Font License |
 
-Code: MIT. SDG 16, target 16.3 (equal access to justice): our own effort, not reviewed by the United Nations.
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
+
+SDG 16, target 16.3 (equal access to justice): our own effort, not reviewed by the United Nations.
 
 Made by Khurram Rashid, [Ibtidaa Tech](https://www.linkedin.com/company/ibtidaatech/) · ibtidaatech@gmail.com
